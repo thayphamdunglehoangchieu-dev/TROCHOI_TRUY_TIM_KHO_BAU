@@ -4,6 +4,7 @@ import { GoogleGenAI, Type } from '@google/genai';
 import dotenv from 'dotenv';
 import { createServer as createViteServer } from 'vite';
 import { Question, StudentLog } from './src/types';
+import mammoth from 'mammoth';
 
 dotenv.config();
 
@@ -616,7 +617,6 @@ Trả về cấu trúc JSON đúng chuẩn mảng 22 câu hỏi tương thích v
 });
 
 // 8b. Gemini: File Attachment OCR parsing supporting PDF, Word docx, and Images (PNG/JPG)
-import mammoth from 'mammoth';
 app.post('/api/gemini/ocr-file', async (req: Request, res: Response) => {
   const { fileBase64, fileName, mimeType } = req.body;
 
