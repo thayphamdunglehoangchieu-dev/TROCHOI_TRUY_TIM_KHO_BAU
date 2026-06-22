@@ -18,3 +18,6 @@ View your app in AI Studio: https://ai.studio/apps/043cfadf-1787-4495-baed-a0e76
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+git add .
+git commit -m "fix: restore missing server endpoints and resolve syntax syntax error"
+git push origin main
